@@ -19,5 +19,5 @@ Python · JavaScript · TypeScript · Kotlin · Java/JSP · MySQL · HTML/CSS
 
 ## 연락
 
-- 포트폴리오: https://10000sun.github.io/portfolio
+- 포트폴리오: https://10000sun.github.io/Portfolio
 - 이메일: lws302@naver.com
