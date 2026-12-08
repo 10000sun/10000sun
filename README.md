@@ -38,28 +38,28 @@ Python · JavaScript · TypeScript · Kotlin · Java/JSP · MySQL · HTML/CSS
 
 ## English
 
-A developer who works mainly in **Python**. Portfolio: https://10000sun.github.io/Portfolio/
+**Wooseung Lee** · I build things mostly in **Python**. Portfolio: https://10000sun.github.io/Portfolio/
 
 **Featured**
 
 | Project | Description | Stack |
 |---|---|---|
-| **Maribot** ([excerpt](https://github.com/10000sun/maribot-core)) | Bot running 24/7 in the Discord community “Evas” — 231 commands from economy and stocks to a wiki, mini-games and AI chat, guarded by ~5,900 tests | Python, discord.py, SQLite, pytest |
-| **Calmonis** (private) | Calendar and notes **Android app** you use alone, then share with a 6-digit code. Personal data stays on the phone; the server handles collaboration and real-time co-editing | JavaScript, Capacitor, Python, FastAPI |
-| [Eva Exam Grader](https://github.com/10000sun/grading-program) | Grading web app for the Evas community’s own exam: six subjects, standard scores, percentiles, grades, rankings, Excel export | JavaScript, Cloudflare Workers, D1 |
+| **Maribot** ([code excerpt](https://github.com/10000sun/maribot-core)) | Bot running 24/7 in the Discord community “Evas”. It has 231 commands, from economy and stocks to a wiki, mini-games and AI chat; ~5,900 tests guard anything that could fail silently | Python, discord.py, SQLite, pytest |
+| **Calmonis** (private) | An **Android** calendar and notes app for solo use, with sharing via a 6-digit code. Personal data stays on the phone; the server handles login, backup and real-time collaboration | JavaScript, Capacitor, Python, FastAPI |
+| [Eva Exam Grader](https://github.com/10000sun/grading-program) | Grading web app for the Evas community’s own exam (modeled on Korea’s college entrance exam): six subjects, standard scores, percentiles, grades, rankings, Excel export | JavaScript, Cloudflare Workers, D1 |
 
 **More projects**
 
 | Project | Description | Stack |
 |---|---|---|
-| petpet ([Android](https://github.com/10000sun/petpetapp) · [Toss mini-app](https://github.com/10000sun/petpetcattoss)) | Pet your home-screen icons / pet a cat to raise it | Kotlin, JavaScript |
+| petpet ([Android](https://github.com/10000sun/petpetapp) · [Apps in Toss](https://github.com/10000sun/petpetcattoss)) | Pet your home-screen icons / pet a cat to raise it | Kotlin, JavaScript |
 | [EasyCal](https://github.com/10000sun/easycal) | Turns a Naver booking link into a calendar event (PWA, iCal subscription) | Python, FastAPI |
 | [Evas Memo](https://github.com/10000sun/evas-memo) · Calendar (private) | Real-time co-editing notes and calendar for the Evas community, Discord login | Python, FastAPI |
 | [Todo-Day Calendar](https://github.com/10000sun/todo-day-calendar) | Calendar, daily to-dos and D-day with widgets and a lock-screen notification | Kotlin, Compose |
 | [dinnerpad](https://github.com/10000sun/dinnerpad) | Offline launchpad soundboard for PC ([installer](https://github.com/10000sun/dinnerpad/releases)) | JavaScript, Electron |
 | [walkytalky](https://github.com/10000sun/walkytalky) | Round-trip walking routes from a time you choose | TypeScript, React Native |
 | [Irreversible](https://github.com/10000sun/napolitan-game) | Horror web game where a guestbook line, turned into a rule by AI, shapes the next player’s maze | JavaScript, Cloudflare, Gemini |
-| [bike-accident](https://github.com/10000sun/bike-accident) | Map of bicycle accident hotspots (first public project, 2023) | JavaScript |
+| [bike-accident](https://github.com/10000sun/bike-accident) | Site showing bicycle accident hotspots by region (first public project, 2023) | JavaScript |
 
 **Skills** Python · JavaScript · TypeScript · Kotlin · Java/JSP · MySQL · HTML/CSS
 
