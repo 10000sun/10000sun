@@ -1,6 +1,4 @@
-# 안녕하세요, 이우승입니다 
-
-Python으로 **디스코드 봇과 웹앱**을 만들고, 주문받아 납품합니다.
+# Python을 주로 쓰는 개발자, 이우승입니다
 
 **포트폴리오 → https://10000sun.github.io/Portfolio/**
 
@@ -8,7 +6,7 @@ Python으로 **디스코드 봇과 웹앱**을 만들고, 주문받아 납품합
 
 | 프로젝트 | 설명 | 기술 |
 |---|---|---|
-| **마리봇** ([코드 예시](https://github.com/10000sun/maribot-core) · [직접 써 보기](https://10000sun.github.io/maribot-demo/)) | 24시간 운영 중인 디스코드 경제 봇. 명령 231개, 테스트 5,265개. 주문제작용 모듈 프레임워크(비공개)로도 납품 | Python, discord.py, pytest |
+| **마리봇** ([코드 예시](https://github.com/10000sun/maribot-core) · [직접 써 보기](https://10000sun.github.io/maribot-demo/)) | 24시간 운영 중인 디스코드 경제 봇. 명령 231개, 테스트 5,265개. 모듈 프레임워크(비공개) | Python, discord.py, pytest |
 | **캘모니스** (비공개) | 혼자 쓰다가 6자리 코드로 함께 쓰는 캘린더·메모. 웹앱 + 안드로이드 앱 | Python, FastAPI, Capacitor |
 | [에바 수능 채점기](https://github.com/10000sun/grading-program) | 접속한 모두가 같은 데이터를 보는 수능 채점 웹앱, 엑셀 내보내기 | JavaScript, Cloudflare Workers, D1 |
 
