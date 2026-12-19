@@ -21,7 +21,7 @@
 | [에바스 메모](https://github.com/10000sun/evas-memo) · 캘린더(비공개) | 에바스 커뮤니티용 실시간 공동 편집 메모 + 캘린더, 디스코드 로그인 | Python, FastAPI |
 | [투두데이 캘린더](https://github.com/10000sun/todo-day-calendar) | 달력 + 일별 할 일 + D-day, 홈 화면 위젯·잠금화면 알림 | Kotlin, Compose |
 | [dinnerpad](https://github.com/10000sun/dinnerpad) | 오프라인 PC용 런치패드 사운드보드 ([설치 파일](https://github.com/10000sun/dinnerpad/releases)) | JavaScript, Electron |
-| [walkytalky](https://github.com/10000sun/walkytalky) | 산책 시간에 맞춘 왕복 산책 경로 앱 | TypeScript, React Native |
+| **마실** (비공개) | 산책 시간에 맞춘 왕복 산책 경로 앱 | TypeScript, React Native |
 | [돌이킬 수 없는](https://github.com/10000sun/napolitan-game) | 방명록에 쓴 글이 AI를 거쳐 다음 사람의 미로가 되는 나폴리탄 괴담 웹 게임 | JavaScript, Cloudflare, Gemini |
 | [bike-accident](https://github.com/10000sun/bike-accident) | 자전거 사고 다발 지역 지도 (첫 공개 프로젝트, 2023) | JavaScript |
 
@@ -57,7 +57,7 @@ Python · JavaScript · TypeScript · Kotlin · Java/JSP · MySQL · HTML/CSS
 | [Evas Memo](https://github.com/10000sun/evas-memo) · Calendar (private) | Real-time co-editing notes and calendar for the Evas community, Discord login | Python, FastAPI |
 | [Todo-Day Calendar](https://github.com/10000sun/todo-day-calendar) | Calendar, daily to-dos and D-day with widgets and a lock-screen notification | Kotlin, Compose |
 | [dinnerpad](https://github.com/10000sun/dinnerpad) | Offline launchpad soundboard for PC ([installer](https://github.com/10000sun/dinnerpad/releases)) | JavaScript, Electron |
-| [walkytalky](https://github.com/10000sun/walkytalky) | Round-trip walking routes from a time you choose | TypeScript, React Native |
+| **Masil** (private) | Round-trip walking routes from a time you choose | TypeScript, React Native |
 | [Irreversible](https://github.com/10000sun/napolitan-game) | Horror web game where a guestbook line, turned into a rule by AI, shapes the next player’s maze | JavaScript, Cloudflare, Gemini |
 | [bike-accident](https://github.com/10000sun/bike-accident) | Site showing bicycle accident hotspots by region (first public project, 2023) | JavaScript |
 
